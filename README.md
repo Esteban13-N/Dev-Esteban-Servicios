@@ -45,9 +45,6 @@ robótica y soporte técnico.
 ![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge)
 ![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
 
-## 📍 Ubicación
-
-Reynosa, Tamaulipas, México.
 
 ## 💜 ¡Cotiza tu proyecto sin compromiso!
 
